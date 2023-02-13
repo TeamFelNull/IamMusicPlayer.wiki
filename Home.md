@@ -3,6 +3,11 @@
 This wiki describes the elements of IamMusicPlayer version 3.20 and later.  
 Therefore, information on earlier versions is not listed.
 
+## Feature
+This mod adds a boombox to play music.  
+Multiplayer support allows you to listen to the same song with multiple players!  
+![Imp](https://cdn.discordapp.com/attachments/358878159615164416/1074782809769660518/2022-03-04_16.png)
+
 ## Download
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iammusicplayer)  
 [Modrinth](https://modrinth.com/mod/iam-music-player)  
