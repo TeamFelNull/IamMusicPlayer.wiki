@@ -3,11 +3,6 @@
 This wiki describes the elements of IamMusicPlayer version 3.20 and later.  
 Therefore, information on earlier versions is not listed.
 
-## Notes on this wiki
-This wiki has been translated from Japanese using DeepL and Google Translate.  
-Therefore, there is a possibility that the meaning may be misinterpreted.  
-Please be aware of this.
-
 ## Download
 [CurseForge](https://www.curseforge.com/minecraft/mc-mods/iammusicplayer)  
 [Modrinth](https://modrinth.com/mod/iam-music-player)  
@@ -37,3 +32,6 @@ And we only support the most recent version of Minecraft and one previous stable
 |  1.19.2  |  3.19.x  |  Fatal bug, only partially backported  |
 |  1.19.3  |  3.20.x~  |  Bugs will be fixed soon and new elements will be added  |
 
+## Contact
+[Discord](https://discord.gg/X9BUF9A)  
+If you share this Discord server, do not share only the URL.
