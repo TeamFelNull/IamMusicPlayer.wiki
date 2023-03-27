@@ -25,7 +25,7 @@ There are no plans to migrate this mod to older versions.
 | ---- | ---- | ---- | ---- |
 |  1.x  |  1.15.2 ~ 1.16.1  |  Forge  |  No  |
 |  2.x  |  1.16.4 ~ 1.16.5  |  Forge  |  No  |
-|  3.x  |  1.17.1 ~ 1.19.3  |  Forge and Fabric  |  [Support List](#Support)  |
+|  3.x  |  1.17.1 ~ 1.19.4  |  Forge and Fabric  |  [Support List](#Support)  |
 
 ## Support
 Currently supported only in 3.x.  
@@ -33,9 +33,9 @@ And we only support the most recent version of Minecraft and one previous stable
 
 |  Minecraft Version  |  Version  |  Support contents  |
 | ---- | ---- | ---- |
-|  1.17.1 ~ 1.18.2  |  3.0 ~ 3.16.1  |  No support  |
+|  1.17.1 ~ 1.18.2, 1.19.3  |  3.0 ~ 3.16.1  |  No support  |
 |  1.19.2  |  3.19.x  |  Fatal bug, only partially backported  |
-|  1.19.3  |  3.20.x~  |  Bugs will be fixed soon and new elements will be added  |
+|  1.19.4  |  3.21.x~  |  Bugs will be fixed soon and new elements will be added  |
 
 ## Contact
 [Discord](https://discord.gg/X9BUF9A)  
