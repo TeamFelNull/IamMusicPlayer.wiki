@@ -33,7 +33,7 @@ And we only support the most recent version of Minecraft and one previous stable
 
 |  Minecraft Version  |  Version  |  Support contents  |
 | ---- | ---- | ---- |
-|  1.17.1 ~ 1.18.2, 1.19.3  |  3.0 ~ 3.16.1  |  No support  |
+|  1.17.1 ~ 1.18.2, 1.19.3  |  3.0 ~ 3.16.1, 3.20.1  |  No support  |
 |  1.19.2  |  3.19.x  |  Fatal bug, only partially backported  |
 |  1.19.4  |  3.21.x~  |  Bugs will be fixed soon and new elements will be added  |
 
